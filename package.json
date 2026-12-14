@@ -1,0 +1,11 @@
+{
+  "name": "cheapbacklinks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CheapBacklinks marketplace: 73,427 sites in SQLite, served 50 rows at a time.",
+  "scripts": {
+    "import": "node --no-warnings --experimental-sqlite server.js --import",
+    "start": "node --no-warnings --experimental-sqlite server.js"
+  },
+  "engines": { "node": ">=22.5" }
+}
